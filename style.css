@@ -1,0 +1,25 @@
+body{
+    background-color:rgb(156,140,185)
+}
+
+.tasti{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px 15px;
+    padding: 10px;
+}
+
+.btn1{
+    font-size: 15px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+
+.busta{
+    background-color: white;
+    width: 450px;
+    height: 300px;
+    align-items: center;
+    margin: 30px 70px;
+    padding: 40px;
+}
